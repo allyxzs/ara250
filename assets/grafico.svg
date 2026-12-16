@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="420" viewBox="0 0 880 420">
+<rect width="100%" height="100%" fill="#050505"/>
+<text x="40" y="52" font-family="sans-serif" font-size="26" font-weight="bold" fill="#ffffff">ARA 250 · Quadros Colaborativos</text>
+<text x="40" y="82" font-family="sans-serif" font-size="16" fill="#d4d4d8">votos por tema — agrupamento das ideias do grupo</text>
+<text x="40" y="138" font-family="sans-serif" font-size="16" fill="#ffffff">verde</text>
+<rect x="190" y="118" width="520" height="30" rx="9" fill="#facc15"/>
+<text x="722" y="139" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">38 votos · 4 cartões</text>
+<text x="40" y="186" font-family="sans-serif" font-size="16" fill="#ffffff">cultura</text>
+<rect x="190" y="166" width="383" height="30" rx="9" fill="#f472b6"/>
+<text x="585" y="187" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">28 votos · 3 cartões</text>
+<text x="40" y="234" font-family="sans-serif" font-size="16" fill="#ffffff">segurança</text>
+<rect x="190" y="214" width="246" height="30" rx="9" fill="#38bdf8"/>
+<text x="448" y="235" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">18 votos · 2 cartões</text>
+<text x="40" y="282" font-family="sans-serif" font-size="16" fill="#ffffff">organização</text>
+<rect x="190" y="262" width="54" height="30" rx="9" fill="#a3e635"/>
+<text x="256" y="283" font-family="sans-serif" font-size="16" font-weight="bold" fill="#ffffff">4 votos · 1 cartões</text>
+<text x="40" y="392" font-family="sans-serif" font-size="16" fill="#a3e635">12 cartões · índice de consenso 49/100 · 2 sem tema</text>
+</svg>
